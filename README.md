@@ -1,6 +1,6 @@
 # Hi
 
-Engineering Manager at Carvana, building 
+Engineering Manager at Carvana, always building.
 
 ## Projects
 
